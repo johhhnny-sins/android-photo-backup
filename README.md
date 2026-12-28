@@ -1,0 +1,101 @@
+# Android Photo Backup: Copy Photos From Phone to PC Over USB, Verified and Resumable
+
+![A phone with a USB cable in front of the words Phone Backup](images/banner.png)
+
+**English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
+Android Photo Backup copies the photos, videos and documents from your Android phone to a Windows PC over USB. It compares every copy with the file on the phone. If the cable comes out, it waits and continues. It never deletes anything from the phone.
+
+<p align="center">
+<a href="../../releases/latest/download/AndroidPhotoBackup.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-1F6F96?style=for-the-badge&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
+&nbsp;
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee" height="46"></a>
+</p>
+
+> [!NOTE]
+> **Early version (0.1).** This version has only been tested with a simulated phone. Do not empty your phone before you open some of the copies yourself.
+
+## What has been tested
+
+| Setup | Status |
+| --- | --- |
+| Simulated phone: cable unplugged, damaged copies, equal names, special letters | Every case ended with correct files or a clear error |
+| OPPO Reno 13 and Samsung Galaxy S22 Ultra | Backed up with my earlier script, which this tool is based on. This version has not run on them yet. |
+| Other phones, iPhone | Other Android phones: not tested. iPhone: does not work. |
+
+## What it does
+
+- Copies camera photos, pictures, videos, downloads, documents, recordings, music and WhatsApp media.
+- Calculates an MD5 checksum on the phone and on the PC, and copies the file again if they differ.
+- Run it again later and it copies only what is new.
+- Writes a list with the result for every file: `_phone_backup.csv`.
+
+## Prerequisites and dependencies
+
+| What | Needed? | How you get it |
+| --- | --- | --- |
+| Windows 10 / 11 | Yes | Tested on Windows 11 |
+| adb | Yes | `winget install Google.PlatformTools` |
+| USB debugging | Yes | On the phone: Settings → About phone → tap **Build number** 7 times, then Developer options → **USB debugging** |
+| USB data cable | Yes | Some cables only charge |
+| Free space | Yes | As much as the files take, plus 1 GB |
+| Python 3.11+ | No | Only to run the code: Python 3.11 or newer. The ZIP does not need it. |
+
+## Quick start
+
+![Four steps: connect, dry run, copy, green result](images/steps.png)
+
+1. Install adb with the command above and turn on USB debugging.
+2. Connect the phone, unlock it and accept the question on its screen.
+3. Download the ZIP, extract it and open **phone_backup.exe**.
+4. Drag the backup folder into the window. After the count, type `YES`.
+5. Wait for **GREEN**. If it says **RED**, run it again and do not delete anything from the phone.
+
+## What keeps your data safe
+
+- It never deletes, renames or changes your files on the phone. It only writes a temporary list, which it removes.
+- It never overwrites a file on the PC. A different file with the same name gets a suffix.
+- Files you delete on the phone stay in the backup.
+- Everything stays on your PC. Nothing is uploaded.
+
+## Command line
+
+```powershell
+git clone https://github.com/johhhnny-sins/android-photo-backup
+cd android-photo-backup
+py phone_backup.py list
+py phone_backup.py copy --to "E:\Phone" --dry-run
+py phone_backup.py copy --to "E:\Phone"
+py phone_backup.py copy --to "E:\Phone" --folders DCIM,Pictures
+py phone_backup.py verify --to "E:\Phone"
+```
+
+Use `--all` for the whole shared storage and `--serial` if more than one phone is connected.
+
+## Use it with Claude Code, Codex or another AI CLI
+
+[`AGENTS.md`](AGENTS.md) tells the agent how to run it safely. Open your tool in the cloned folder and paste:
+
+> Read AGENTS.md. Run the simulation, explain the result, and ask me before you change anything.
+
+## FAQ
+
+**It says “No phone found”.** Try another cable or USB port, unlock the phone and check USB debugging.
+
+**Does it copy contacts, messages or app data?** No. Only files in the shared storage.
+
+**Why is it better than dragging files in Explorer?** Explorer does not compare the copies, and it does not continue after the cable comes out.
+
+**Can I turn off USB debugging afterwards?** Yes, and it is a good idea.
+
+## Contributing
+
+Open an [issue](../../issues) with your phone model, Android version and the message you got. Do not post `_phone_backup.csv` or `_phone_backup.tsv`, because they list your files.
+
+Questions or ideas? Ask in [Discussions](../../discussions).
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Independent project, not affiliated with Google, OPPO, Samsung, WhatsApp. Use at your own risk.
+
+The banner uses two photos from Pixabay ([main photo](https://pixabay.com/photos/smartphone-phone-charger-loading-1641906/), [thumbs-up](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), which stay under the [Pixabay Content License](https://pixabay.com/service/license-summary/).

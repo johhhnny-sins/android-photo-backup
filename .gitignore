@@ -1,0 +1,6 @@
+.venv/
+build/
+platform-tools/
+__pycache__/
+_phone_backup.*
+_incoming/

@@ -1,0 +1,101 @@
+# Android Photo Backup : copier les photos du téléphone vers le PC en USB, avec vérification et reprise
+
+![Un téléphone relié à un câble USB devant les mots Phone Backup](images/banner.png)
+
+[English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · **Français** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
+Android Photo Backup copie en USB les photos, vidéos et documents de votre téléphone Android vers un PC Windows. Chaque copie est comparée au fichier du téléphone. Si le câble se débranche, l’outil attend puis continue. Il ne supprime jamais rien sur le téléphone.
+
+<p align="center">
+<a href="../../releases/latest/download/AndroidPhotoBackup.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-1F6F96?style=for-the-badge&logoColor=white" alt="Télécharger pour Windows (ZIP)" height="46"></a>
+&nbsp;
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Offrez-moi un café" height="46"></a>
+</p>
+
+> [!NOTE]
+> **Première version (0.1).** Cette version n’a été testée qu’avec un téléphone simulé. Ne videz pas votre téléphone avant d’avoir ouvert vous-même quelques copies.
+
+## Ce qui a été testé
+
+| Configuration | Résultat |
+| --- | --- |
+| Téléphone simulé : câble débranché, copies endommagées, noms identiques, caractères spéciaux | Dans tous les cas, des fichiers corrects ou une erreur claire |
+| OPPO Reno 13 et Samsung Galaxy S22 Ultra | Sauvegardés avec mon ancien script, dont cet outil est issu. Cette version n’y a pas encore été lancée. |
+| Autres téléphones, iPhone | Autres téléphones Android : non testés. Ne fonctionne pas avec un iPhone. |
+
+## Ce que fait l’outil
+
+- Copie les photos de l’appareil, images, vidéos, téléchargements, documents, enregistrements, musiques et médias WhatsApp.
+- Calcule une somme MD5 sur le téléphone et sur le PC, et recopie le fichier si elles diffèrent.
+- Relancé plus tard, il ne copie que les nouveautés.
+- Écrit une liste avec le résultat de chaque fichier : `_phone_backup.csv`.
+
+## Prérequis et dépendances
+
+| Élément | Obligatoire ? | Où le trouver |
+| --- | --- | --- |
+| Windows 10 / 11 | Oui | Testé sous Windows 11 |
+| adb | Oui | `winget install Google.PlatformTools` |
+| Débogage USB | Oui | Sur le téléphone : Paramètres → À propos du téléphone → appuyez 7 fois sur **Numéro de build**, puis Options pour les développeurs → **Débogage USB** |
+| Câble USB de données | Oui | Certains câbles ne font que charger |
+| Espace libre | Oui | Le poids des fichiers, plus 1 Go |
+| Python 3.11+ | Non | Uniquement pour exécuter le code : Python 3.11 ou plus récent. Le ZIP n’en a pas besoin. |
+
+## Démarrage rapide
+
+![Quatre étapes : connecter, simuler, copier, résultat vert](images/steps.png)
+
+1. Installez adb avec la commande ci-dessus et activez le débogage USB.
+2. Branchez le téléphone, déverrouillez-le et acceptez la demande affichée à l’écran.
+3. Téléchargez le ZIP, décompressez-le et ouvrez **phone_backup.exe**.
+4. Faites glisser le dossier de sauvegarde dans la fenêtre. Après le comptage, tapez `YES`.
+5. Attendez **GREEN** (vert). Si **RED** (rouge) s’affiche, relancez l’outil et ne supprimez rien sur le téléphone.
+
+## Ce qui protège vos données
+
+- Il ne supprime, ne renomme et ne modifie jamais vos fichiers sur le téléphone. Il y écrit seulement une liste temporaire, qu’il efface.
+- Il n’écrase jamais un fichier du PC. Un fichier différent portant le même nom reçoit un suffixe.
+- Ce que vous supprimez du téléphone reste dans la sauvegarde.
+- Tout reste sur votre PC. Rien n’est envoyé sur Internet.
+
+## Ligne de commande
+
+```powershell
+git clone https://github.com/johhhnny-sins/android-photo-backup
+cd android-photo-backup
+py phone_backup.py list
+py phone_backup.py copy --to "E:\Phone" --dry-run
+py phone_backup.py copy --to "E:\Phone"
+py phone_backup.py copy --to "E:\Phone" --folders DCIM,Pictures
+py phone_backup.py verify --to "E:\Phone"
+```
+
+Utilisez `--all` pour tout le stockage partagé et `--serial` si plusieurs téléphones sont branchés.
+
+## Utilisation avec Claude Code, Codex ou une autre IA en terminal
+
+[`AGENTS.md`](AGENTS.md) explique à l’agent comment travailler sans risque. Ouvrez votre outil dans le dossier cloné et collez :
+
+> Lis AGENTS.md. Lance la simulation, explique-moi le résultat et demande-moi avant toute modification.
+
+## Questions fréquentes
+
+**Le message « No phone found » s’affiche.** Essayez un autre câble ou un autre port USB, déverrouillez le téléphone et vérifiez le débogage USB.
+
+**Copie-t-il les contacts, les messages ou les données des applications ?** Non. Uniquement les fichiers du stockage partagé.
+
+**Quel avantage par rapport à un glisser-déposer dans l’Explorateur ?** L’Explorateur ne compare pas les copies et ne reprend pas après une déconnexion du câble.
+
+**Puis-je désactiver ensuite le débogage USB ?** Oui, et c’est conseillé.
+
+## Contribuer
+
+Ouvrez une [issue](../../issues) avec le modèle du téléphone, la version d’Android et le message obtenu. Ne publiez ni `_phone_backup.csv` ni `_phone_backup.tsv` : ils contiennent la liste de vos fichiers.
+
+Une question ou une idée ? Écrivez dans [Discussions](../../discussions).
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo rémunérées. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Projet indépendant, sans lien avec Google, OPPO, Samsung, WhatsApp. À utiliser à vos risques.
+
+La bannière utilise deux photos de Pixabay ([photo principale](https://pixabay.com/photos/smartphone-phone-charger-loading-1641906/), [pouce levé](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), qui restent soumises à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).
