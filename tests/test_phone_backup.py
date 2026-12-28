@@ -46,7 +46,12 @@ class T(unittest.TestCase):
         self.assertIn("Notes", self.go("list", "--all")[1])
         self.assertEqual(self.go("verify", "--to", str(self.dest))[0], 0)
         (self.dest / "Pictures/a.jpg").write_bytes(b"OTHER A")
+        (self.dest / "DCIM/Camera/a.jpg").unlink()
         self.assertEqual(self.go("verify", "--to", str(self.dest))[0], 1)
+        self.assertIn("(2 now)", self.copy()[1])   # verify marked both, so copy brings them again
+        self.assertEqual((self.dest / "Pictures/a.jpg").read_bytes(), b"OTHER A")
+        self.assertEqual({p.read_bytes() for p in (self.dest / "Pictures").iterdir()}, {b"OTHER A", b"other a"})
+        self.assertEqual(self.go("verify", "--to", str(self.dest))[0], 0)
 
     def test_cable_and_corruption(self):
         self.faults(cable=True, corrupt={"DCIM/Camera/a.jpg": 2})

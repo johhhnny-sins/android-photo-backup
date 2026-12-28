@@ -16,13 +16,14 @@ Do not run `phone_backup.py` without arguments: it asks questions in the window.
 2. Ask for the destination folder. Then `py phone_backup.py copy --to "E:\Phone" --dry-run`, and show the count, the size and the free space.
 3. After the user confirms, run it without `--dry-run`. If the cable comes out, it waits.
 4. Report the result: GREEN or RED, and every file that failed. RED: run the same command again.
-5. Check again later: `py phone_backup.py verify --to "E:\Phone"`.
+5. Check again later: `py phone_backup.py verify --to "E:\Phone"`. RED: run `copy` again; it brings the damaged or missing files again.
 
 ## Rules
 
 - Never delete, move or rename anything on the phone, with this tool or with adb.
 - Do not say the phone is safe to wipe. Say what was verified, that only the chosen folders were copied, and that contacts, messages and app data are not included.
-- This version was tested only with a simulated phone. Ask the user to open some copies.
+- This version was tested on one real phone (OPPO Reno 13). Ask the user to open some copies.
+- Thumbnails made by Android and photos in the phone's trash are not copied. Say so.
 - Do not post `_phone_backup.csv`, `_phone_backup.tsv` or phone serial numbers.
 
 ## Editing this repo

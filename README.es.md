@@ -13,14 +13,16 @@ Android Photo Backup copia por USB las fotos, los vídeos y los documentos de tu
 </p>
 
 > [!NOTE]
-> **Versión inicial (0.1).** Esta versión solo se ha probado con un móvil simulado. No vacíes el móvil sin abrir antes tú mismo algunas de las copias.
+> **Versión inicial (0.1).** Probado hasta ahora en un solo móvil real. No vacíes el móvil sin abrir antes tú mismo algunas de las copias.
 
 ## Qué se ha probado
 
 | Configuración | Resultado |
 | --- | --- |
 | Móvil simulado: cable desconectado, copias dañadas, nombres repetidos, letras especiales | En todos los casos, archivos correctos o un error claro |
-| OPPO Reno 13 y Samsung Galaxy S22 Ultra | Copiados con mi script anterior, en el que se basa esta herramienta. Esta versión aún no se ha ejecutado en ellos. |
+| OPPO Reno 13, Android 16 | 592 archivos, 4,75 GB en 3 minutos (31 MB/s). Una comprobación MD5 aparte confirmó que todos eran idénticos. Continuó tras cortarse la conexión y tras cerrar el programa. |
+| Carpeta de WhatsApp del mismo móvil | Unos 20.000 archivos pequeños copiados y verificados, a unos 17 MB/s. Detuve la prueba antes de terminar la carpeta (73.614 archivos). |
+| Samsung Galaxy S22 Ultra | Copiado solo con mi script anterior, no con esta versión |
 | Otros móviles, iPhone | Otros móviles Android: sin probar. En iPhone no funciona. |
 
 ## Qué hace
@@ -29,6 +31,8 @@ Android Photo Backup copia por USB las fotos, los vídeos y los documentos de tu
 - Calcula la suma MD5 en el móvil y en el PC, y vuelve a copiar el archivo si no coinciden.
 - Si la ejecutas más adelante, copia solo lo nuevo.
 - Escribe una lista con el resultado de cada archivo: `_phone_backup.csv`.
+- Omite las miniaturas que crea Android y las fotos de la papelera del móvil.
+- `verify` vuelve a leer las copias. Si alguna está dañada o falta, el siguiente `copy` la trae de nuevo.
 
 ## Requisitos y dependencias
 

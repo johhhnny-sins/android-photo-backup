@@ -13,14 +13,16 @@ Android Photo Backup copiază prin USB pozele, filmele și documentele de pe tel
 </p>
 
 > [!NOTE]
-> **Versiune timpurie (0.1).** Versiunea asta a fost testată doar cu un telefon simulat. Nu goli telefonul până nu deschizi chiar tu câteva dintre copii.
+> **Versiune timpurie (0.1).** Testată până acum pe un singur telefon real. Nu goli telefonul până nu deschizi chiar tu câteva dintre copii.
 
 ## Ce s-a testat
 
 | Configurație | Rezultat |
 | --- | --- |
 | Telefon simulat: cablu scos, copii stricate, nume identice, litere speciale | În toate cazurile, fișiere corecte sau o eroare clară |
-| OPPO Reno 13 și Samsung Galaxy S22 Ultra | Salvate cu scriptul meu mai vechi, de la care pornește unealta. Versiunea asta nu a rulat încă pe ele. |
+| OPPO Reno 13, Android 16 | 592 de fișiere, 4,75 GB în 3 minute (31 MB/s). O verificare MD5 separată le-a găsit pe toate identice. A continuat după ce s-a întrerupt legătura și după ce programul a fost închis. |
+| Folderul WhatsApp de pe același telefon | Aproximativ 20.000 de fișiere mici copiate și verificate, cu circa 17 MB/s. Am oprit testul înainte de finalul folderului (73.614 fișiere). |
+| Samsung Galaxy S22 Ultra | Salvat doar cu scriptul meu mai vechi, nu cu versiunea asta |
 | Alte telefoane, iPhone | Alte telefoane Android: netestate. Pe iPhone nu merge. |
 
 ## Ce face
@@ -29,6 +31,8 @@ Android Photo Backup copiază prin USB pozele, filmele și documentele de pe tel
 - Calculează suma MD5 pe telefon și pe PC și copiază din nou fișierul dacă diferă.
 - Când o rulezi din nou, copiază doar ce e nou.
 - Scrie o listă cu rezultatul fiecărui fișier: `_phone_backup.csv`.
+- Sare peste miniaturile create de Android și peste pozele din coșul de gunoi al telefonului.
+- `verify` recitește copiile. Dacă una e stricată sau lipsește, următorul `copy` o aduce din nou.
 
 ## Cerințe și dependențe
 

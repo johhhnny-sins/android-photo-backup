@@ -13,14 +13,16 @@ Android Photo Backup copies the photos, videos and documents from your Android p
 </p>
 
 > [!NOTE]
-> **Early version (0.1).** This version has only been tested with a simulated phone. Do not empty your phone before you open some of the copies yourself.
+> **Early version (0.1).** Tested on one real phone so far. Do not empty your phone before you open some of the copies yourself.
 
 ## What has been tested
 
 | Setup | Status |
 | --- | --- |
 | Simulated phone: cable unplugged, damaged copies, equal names, special letters | Every case ended with correct files or a clear error |
-| OPPO Reno 13 and Samsung Galaxy S22 Ultra | Backed up with my earlier script, which this tool is based on. This version has not run on them yet. |
+| OPPO Reno 13, Android 16 | 592 files, 4.75 GB in 3 minutes (31 MB/s). A separate MD5 check found all of them identical. It continued after the connection was cut and after the program was closed. |
+| WhatsApp folder on the same phone | About 20,000 small files copied and verified, at about 17 MB/s. I stopped the test before the end of the folder (73,614 files). |
+| Samsung Galaxy S22 Ultra | Backed up with my earlier script only, not with this version |
 | Other phones, iPhone | Other Android phones: not tested. iPhone: does not work. |
 
 ## What it does
@@ -29,6 +31,8 @@ Android Photo Backup copies the photos, videos and documents from your Android p
 - Calculates an MD5 checksum on the phone and on the PC, and copies the file again if they differ.
 - Run it again later and it copies only what is new.
 - Writes a list with the result for every file: `_phone_backup.csv`.
+- Skips the thumbnails that Android makes by itself and the photos in the phone’s trash.
+- `verify` reads the copies again. If one is damaged or missing, the next `copy` brings it again.
 
 ## Prerequisites and dependencies
 

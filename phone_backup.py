@@ -258,18 +258,25 @@ def verify(dest):
     state = read_state(dest)
     if not state:
         sys.exit(f"No backup made with this tool in {dest}")
-    bad = []
-    for i, (rel, (md5, _, _, local)) in enumerate(sorted(state.items()), 1):
+    bad, again = [], []
+    for i, (rel, (md5, size, _, local)) in enumerate(sorted(state.items()), 1):
         full = long(os.path.join(dest, local))
         if not os.path.exists(full):
             bad.append(f"MISSING: {local}")
         elif md5_file(full) != md5:
             bad.append(f"CHANGED: {local}")
+        if len(bad) > len(again):
+            again.append(f"{md5}\t{size}\t-1\t{local}\t{rel}\n")
         if i % 500 == 0:
             print(f"  {i}/{len(state)}", flush=True)
+    if again:   # a date that never matches the phone: the next copy brings these files again
+        with open(os.path.join(dest, STATE), "a", encoding="utf-8", errors="surrogateescape", newline="\n") as f:
+            f.writelines(again)
     print(f"{'RED' if bad else 'GREEN'}: {len(state) - len(bad)} of {len(state)} files are identical to the phone.")
     for b in bad[:50]:
         print("  " + b)
+    if bad:
+        print("Run copy again with the phone connected. It brings these files again and leaves a changed file where it is.")
     return 1 if bad else 0
 
 

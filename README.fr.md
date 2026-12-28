@@ -13,14 +13,16 @@ Android Photo Backup copie en USB les photos, vidéos et documents de votre tél
 </p>
 
 > [!NOTE]
-> **Première version (0.1).** Cette version n’a été testée qu’avec un téléphone simulé. Ne videz pas votre téléphone avant d’avoir ouvert vous-même quelques copies.
+> **Première version (0.1).** Testé pour l’instant sur un seul vrai téléphone. Ne videz pas votre téléphone avant d’avoir ouvert vous-même quelques copies.
 
 ## Ce qui a été testé
 
 | Configuration | Résultat |
 | --- | --- |
 | Téléphone simulé : câble débranché, copies endommagées, noms identiques, caractères spéciaux | Dans tous les cas, des fichiers corrects ou une erreur claire |
-| OPPO Reno 13 et Samsung Galaxy S22 Ultra | Sauvegardés avec mon ancien script, dont cet outil est issu. Cette version n’y a pas encore été lancée. |
+| OPPO Reno 13, Android 16 | 592 fichiers, 4,75 Go en 3 minutes (31 Mo/s). Une vérification MD5 séparée les a tous trouvés identiques. La copie a repris après une coupure de la connexion et après la fermeture du programme. |
+| Dossier WhatsApp du même téléphone | Environ 20 000 petits fichiers copiés et vérifiés, à environ 17 Mo/s. J’ai arrêté le test avant la fin du dossier (73 614 fichiers). |
+| Samsung Galaxy S22 Ultra | Sauvegardé uniquement avec mon ancien script, pas avec cette version |
 | Autres téléphones, iPhone | Autres téléphones Android : non testés. Ne fonctionne pas avec un iPhone. |
 
 ## Ce que fait l’outil
@@ -29,6 +31,8 @@ Android Photo Backup copie en USB les photos, vidéos et documents de votre tél
 - Calcule une somme MD5 sur le téléphone et sur le PC, et recopie le fichier si elles diffèrent.
 - Relancé plus tard, il ne copie que les nouveautés.
 - Écrit une liste avec le résultat de chaque fichier : `_phone_backup.csv`.
+- Ignore les miniatures créées par Android et les photos de la corbeille du téléphone.
+- `verify` relit les copies. Si l’une est endommagée ou manquante, le prochain `copy` la récupère.
 
 ## Prérequis et dépendances
 
