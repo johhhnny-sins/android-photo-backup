@@ -29,3 +29,5 @@ Do not run `phone_backup.py` without arguments: it asks questions in the window.
 ## Editing this repo
 
 - `phone_backup.py` is the whole tool, standard library only. Tests: `py tests/test_phone_backup.py`, which uses `tests/fake_adb.py`.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.

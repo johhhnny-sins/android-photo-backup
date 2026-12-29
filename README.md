@@ -15,6 +15,8 @@ Android Photo Backup copies the photos, videos and documents from your Android p
 > [!NOTE]
 > **Early version (0.1).** Tested on one real phone so far. Do not empty your phone before you open some of the copies yourself.
 
+![Demo: Android Photo Backup](images/demo.gif)
+
 ## What has been tested
 
 | Setup | Status |
@@ -91,6 +93,17 @@ Use `--all` for the whole shared storage and `--serial` if more than one phone i
 **Why is it better than dragging files in Explorer?** Explorer does not compare the copies, and it does not continue after the cable comes out.
 
 **Can I turn off USB debugging afterwards?** Yes, and it is a good idea.
+
+## More free tools
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive): Copy SD cards to two drives and verify every file
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure): Batch exposure and white balance in Lightroom Classic, learned from your own edits
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup): Find the RAW photos you never exported and move them aside
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker): Make delivered JPG photos about three times smaller, with undo
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv): Free up memory on a rooted LG webOS TV
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup): Keep the history of your WordPress pages and posts in Git
 
 ## Contributing
 

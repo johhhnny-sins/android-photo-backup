@@ -15,6 +15,8 @@ Android Photo Backup copiază prin USB pozele, filmele și documentele de pe tel
 > [!NOTE]
 > **Versiune timpurie (0.1).** Testată până acum pe un singur telefon real. Nu goli telefonul până nu deschizi chiar tu câteva dintre copii.
 
+![Demo: Android Photo Backup](images/demo.gif)
+
 ## Ce s-a testat
 
 | Configurație | Rezultat |
@@ -91,6 +93,17 @@ Folosește `--all` pentru toată memoria partajată și `--serial` dacă ai mai 
 **De ce e mai bună decât copierea din Explorer?** Explorer nu compară copiile și nu continuă după ce iese cablul.
 
 **Pot opri depanarea USB la final?** Da, și e bine să o faci.
+
+## Alte unelte gratuite
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ro.md): Copiază cardurile SD pe două discuri și verifică fiecare fișier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ro.md): Expunere și temperatură de culoare în serie în Lightroom Classic, învățate din editările tale
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ro.md): Găsește pozele RAW pe care nu le-ai exportat și le mută separat
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ro.md): Face pozele JPG livrate de vreo trei ori mai mici, cu anulare
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ro.md): Oprește aplicațiile inutile de pe Android prin ADB, fără root, reversibil
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ro.md): Eliberează memorie pe un televizor LG webOS cu root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ro.md): Transformă radioul străin în text pe PC-ul tău, cu server MCP pentru Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ro.md): Păstrează în Git istoricul paginilor și articolelor WordPress
 
 ## Contribuie
 

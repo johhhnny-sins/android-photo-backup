@@ -15,6 +15,8 @@ Android Photo Backup copie en USB les photos, vidéos et documents de votre tél
 > [!NOTE]
 > **Première version (0.1).** Testé pour l’instant sur un seul vrai téléphone. Ne videz pas votre téléphone avant d’avoir ouvert vous-même quelques copies.
 
+![Démonstration: Android Photo Backup](images/demo.gif)
+
 ## Ce qui a été testé
 
 | Configuration | Résultat |
@@ -91,6 +93,17 @@ Utilisez `--all` pour tout le stockage partagé et `--serial` si plusieurs tél�
 **Quel avantage par rapport à un glisser-déposer dans l’Explorateur ?** L’Explorateur ne compare pas les copies et ne reprend pas après une déconnexion du câble.
 
 **Puis-je désactiver ensuite le débogage USB ?** Oui, et c’est conseillé.
+
+## D’autres outils gratuits
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.fr.md): Copie les cartes SD sur deux disques et vérifie chaque fichier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.fr.md): Exposition et balance des blancs par lot dans Lightroom Classic, apprises de vos propres retouches
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.fr.md): Trouve les photos RAW jamais exportées et les met de côté
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.fr.md): Réduit les photos JPG livrées à environ un tiers, avec annulation
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.fr.md): Désactive les applications inutiles d’Android via ADB, sans root, réversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.fr.md): Libère de la mémoire sur un téléviseur LG webOS rooté
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.fr.md): Transforme la radio étrangère en texte sur votre PC, avec un serveur MCP pour Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.fr.md): Garde dans Git l’historique de vos pages et articles WordPress
 
 ## Contribuer
 

@@ -15,6 +15,8 @@ Android Photo Backup copia por USB las fotos, los vídeos y los documentos de tu
 > [!NOTE]
 > **Versión inicial (0.1).** Probado hasta ahora en un solo móvil real. No vacíes el móvil sin abrir antes tú mismo algunas de las copias.
 
+![Demostración: Android Photo Backup](images/demo.gif)
+
 ## Qué se ha probado
 
 | Configuración | Resultado |
@@ -91,6 +93,17 @@ Usa `--all` para todo el almacenamiento compartido y `--serial` si hay más de u
 **¿Qué ventaja tiene frente a arrastrar los archivos en el Explorador?** El Explorador no compara las copias ni continúa cuando se desconecta el cable.
 
 **¿Puedo desactivar después la depuración USB?** Sí, y es buena idea.
+
+## Más herramientas gratuitas
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.es.md): Copia tarjetas SD a dos discos y verifica cada archivo
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.es.md): Exposición y balance de blancos por lotes en Lightroom Classic, aprendidos de tus propias ediciones
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.es.md): Encuentra las fotos RAW que nunca exportaste y las aparta
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.es.md): Reduce las fotos JPG entregadas a cerca de un tercio, con opción de deshacer
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.es.md): Desactiva el bloatware de Android por ADB, sin root y reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.es.md): Libera memoria en un televisor LG webOS con root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.es.md): Convierte la radio extranjera en texto en tu PC, con un servidor MCP para Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.es.md): Guarda en Git el historial de tus páginas y entradas de WordPress
 
 ## Contribuir
 
