@@ -12,6 +12,12 @@ Android Photo Backup copies the photos, videos and documents from your Android p
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="46"></a>
 </p>
 
+**Why this one**
+
+- **Checks every new copy**: each file is compared with the phone using MD5
+- **Never deletes from your backup**: photos you delete from the phone stay on the PC
+- **Continues after a disconnect**: if the cable comes out, it waits and goes on
+
 > [!NOTE]
 > **Early version (0.1).** Tested on one real phone so far. Do not empty your phone before you open some of the copies yourself.
 

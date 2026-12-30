@@ -12,6 +12,12 @@ Android Photo Backup은 Android 휴대전화의 사진, 동영상, 문서를 USB
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
+**이 도구를 고르는 이유**
+
+- **새 복사본을 모두 확인**: 파일마다 MD5로 휴대전화의 원본과 비교합니다
+- **백업에서 아무것도 지우지 않음**: 휴대전화에서 지운 사진도 PC에 남습니다
+- **연결이 끊겨도 이어서 진행**: 케이블이 빠지면 기다렸다가 계속합니다
+
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 지금까지 실제 휴대전화 한 대에서만 테스트했습니다. 휴대전화를 비우기 전에 복사본 몇 개를 직접 열어 확인하세요.
 

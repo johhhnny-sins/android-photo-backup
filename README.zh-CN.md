@@ -12,6 +12,12 @@ Android Photo Backup 通过 USB 把安卓手机里的照片、视频和文档复
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **检查每个新副本**：每个文件都用 MD5 与手机上的原文件比对
+- **绝不删除备份**：手机上删掉的照片仍保留在电脑上
+- **断开后可继续**：数据线脱落时会等待，然后接着复制
+
 > [!NOTE]
 > **早期版本 (0.1)。** 目前只在一部真实手机上测试过。清空手机之前，请亲自打开一些副本确认。
 

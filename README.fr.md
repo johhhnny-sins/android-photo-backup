@@ -12,6 +12,12 @@ Android Photo Backup copie en USB les photos, vidéos et documents de votre tél
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Laisser un pourboire" height="46"></a>
 </p>
 
+**Pourquoi celui-ci**
+
+- **Vérifie chaque nouvelle copie** : chaque fichier est comparé à celui du téléphone avec MD5
+- **Ne supprime rien de votre sauvegarde** : les photos effacées du téléphone restent sur le PC
+- **Reprend après une déconnexion** : si le câble se débranche, il attend puis continue
+
 > [!NOTE]
 > **Première version (0.1).** Testé pour l’instant sur un seul vrai téléphone. Ne videz pas votre téléphone avant d’avoir ouvert vous-même quelques copies.
 

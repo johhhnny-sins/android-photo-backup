@@ -12,6 +12,12 @@ Android Photo Backup は、Android スマートフォンの写真、動画、書
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="46"></a>
 </p>
 
+**選ぶ理由**
+
+- **新しいコピーをすべて確認**：1 ファイルずつ MD5 でスマートフォン側と照合します
+- **バックアップから削除しない**：スマートフォンで消した写真も PC に残ります
+- **切断されても続きから**：ケーブルが抜けたら待機し、つなぎ直すと再開します
+
 > [!NOTE]
 > **初期バージョン (0.1) です。** 実機でのテストは、まだ 1 台だけです。スマートフォンのデータを消す前に、コピーをいくつかご自身で開いて確認してください。
 

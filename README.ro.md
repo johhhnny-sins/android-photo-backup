@@ -12,6 +12,12 @@ Android Photo Backup copiază prin USB pozele, filmele și documentele de pe tel
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Verifică fiecare copie nouă**: compară fiecare fișier cu cel din telefon, prin MD5
+- **Nu șterge nimic din backup**: pozele șterse din telefon rămân pe PC
+- **Continuă după deconectare**: dacă iese cablul, așteaptă și merge mai departe
+
 > [!NOTE]
 > **Versiune timpurie (0.1).** Testată până acum pe un singur telefon real. Nu goli telefonul până nu deschizi chiar tu câteva dintre copii.
 
