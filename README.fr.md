@@ -84,6 +84,16 @@ Utilisez `--all` pour tout le stockage partagé et `--serial` si plusieurs tél�
 
 > Lis AGENTS.md. Lance la simulation, explique-moi le résultat et demande-moi avant toute modification.
 
+## Comparaison avec d’autres outils
+
+| Outil | Vérifie chaque copie avec MD5 ? |
+|---|---|
+| **Android Photo Backup** | **Toujours** |
+| [adb-sync](https://github.com/arzkar/adb-sync) | Seulement avec `--checksum` |
+| Copie dans l’Explorateur Windows | Non |
+
+Vérifié le 30 décembre 2026. Lors de mon test, 592 fichiers (4,75 GB) ont été copiés à 31 MB/s et tous étaient identiques. adb-sync peut aussi copier du PC vers le téléphone.
+
 ## Questions fréquentes
 
 **Le message « No phone found » s’affiche.** Essayez un autre câble ou un autre port USB, déverrouillez le téléphone et vérifiez le débogage USB.

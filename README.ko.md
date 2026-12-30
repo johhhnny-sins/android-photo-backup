@@ -84,6 +84,16 @@ py phone_backup.py verify --to "E:\Phone"
 
 > AGENTS.md를 읽고 시뮬레이션을 실행한 뒤 결과를 설명해 줘. 무엇이든 바꾸기 전에 먼저 나에게 물어봐.
 
+## 다른 도구와 비교
+
+| 도구 | 모든 복사본을 MD5로 확인하나요? |
+|---|---|
+| **Android Photo Backup** | **항상** |
+| [adb-sync](https://github.com/arzkar/adb-sync) | `--checksum`을 쓸 때만 |
+| Windows 탐색기에서 복사 | 아니요 |
+
+2026년 12월 30일에 확인했습니다. 직접 테스트했을 때 파일 592개(4.75 GB)를 31 MB/s로 복사했고 모두 일치했습니다. adb-sync는 PC에서 휴대전화로도 복사할 수 있습니다.
+
 ## 자주 묻는 질문
 
 **“No phone found”라고 나옵니다.** 다른 케이블이나 USB 포트를 써 보고, 잠금을 풀고, USB 디버깅을 확인하세요.

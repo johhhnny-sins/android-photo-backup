@@ -84,6 +84,16 @@ Use `--all` for the whole shared storage and `--serial` if more than one phone i
 
 > Read AGENTS.md. Run the simulation, explain the result, and ask me before you change anything.
 
+## How it compares
+
+| Tool | Checks every copy with MD5? |
+|---|---|
+| **Android Photo Backup** | **Always** |
+| [adb-sync](https://github.com/arzkar/adb-sync) | Only with `--checksum` |
+| Copying in Windows Explorer | No |
+
+Checked on 30 December 2026. In my test, 592 files (4.75 GB) were copied at 31 MB/s and all were identical. adb-sync can also copy from the PC to the phone.
+
 ## FAQ
 
 **It says “No phone found”.** Try another cable or USB port, unlock the phone and check USB debugging.

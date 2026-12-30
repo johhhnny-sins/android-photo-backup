@@ -84,6 +84,16 @@ Folosește `--all` pentru toată memoria partajată și `--serial` dacă ai mai 
 
 > Citește AGENTS.md. Rulează simularea, explică-mi rezultatul și întreabă-mă înainte să schimbi ceva.
 
+## Față de alte programe
+
+| Unealtă | Verifică fiecare copie cu MD5? |
+|---|---|
+| **Android Photo Backup** | **Mereu** |
+| [adb-sync](https://github.com/arzkar/adb-sync) | Doar cu `--checksum` |
+| Copiere în Windows Explorer | Nu |
+
+Verificat pe 30 decembrie 2026. La testul meu, 592 de fișiere (4,75 GB) s-au copiat cu 31 MB/s și toate au fost identice. adb-sync poate copia și de pe PC pe telefon.
+
 ## Întrebări frecvente
 
 **Scrie „No phone found”.** Încearcă alt cablu sau alt port USB, deblochează telefonul și verifică depanarea USB.
