@@ -89,8 +89,8 @@ py phone_backup.py verify --to "E:\Phone"
 | टूल | हर कॉपी को MD5 से जाँचता है? |
 |---|---|
 | **Android Photo Backup** | **हमेशा** |
-| [adb-sync](https://github.com/arzkar/adb-sync) | सिर्फ़ `--checksum` के साथ |
-| Windows Explorer में कॉपी करना | नहीं |
+| [adb-sync](https://github.com/arzkar/adb-sync) | नहीं। `--checksum` कॉपी से पहले फ़ाइलें मिलाता है |
+| Windows Explorer में कॉपी करना | ऐसा विकल्प नहीं है |
 
 30 दिसंबर 2026 को जाँचा गया। मेरे टेस्ट में 592 फ़ाइलें (4.75 GB) 31 MB/s की रफ़्तार से कॉपी हुईं और सभी एक जैसी निकलीं। adb-sync PC से फ़ोन पर भी कॉपी कर सकता है।
 

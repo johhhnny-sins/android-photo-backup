@@ -89,8 +89,8 @@ py phone_backup.py verify --to "E:\Phone"
 | 工具 | 用 MD5 校验每个副本？ |
 |---|---|
 | **Android Photo Backup** | **始终** |
-| [adb-sync](https://github.com/arzkar/adb-sync) | 仅在使用 `--checksum` 时 |
-| 在 Windows 资源管理器中复制 | 否 |
+| [adb-sync](https://github.com/arzkar/adb-sync) | 否。`--checksum` 在复制前比较文件 |
+| 在 Windows 资源管理器中复制 | 没有此选项 |
 
 核对日期：2026 年 12 月 30 日。在我的测试中，592 个文件（4.75 GB）以 31 MB/s 的速度复制，全部一致。adb-sync 还可以从电脑复制到手机。
 

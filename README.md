@@ -89,8 +89,8 @@ Use `--all` for the whole shared storage and `--serial` if more than one phone i
 | Tool | Checks every copy with MD5? |
 |---|---|
 | **Android Photo Backup** | **Always** |
-| [adb-sync](https://github.com/arzkar/adb-sync) | Only with `--checksum` |
-| Copying in Windows Explorer | No |
+| [adb-sync](https://github.com/arzkar/adb-sync) | No. `--checksum` compares files before copying |
+| Copying in Windows Explorer | No such option |
 
 Checked on 30 December 2026. In my test, 592 files (4.75 GB) were copied at 31 MB/s and all were identical. adb-sync can also copy from the PC to the phone.
 

@@ -89,8 +89,8 @@ py phone_backup.py verify --to "E:\Phone"
 | ツール | すべてのコピーを MD5 で確認する？ |
 |---|---|
 | **Android Photo Backup** | **常に** |
-| [adb-sync](https://github.com/arzkar/adb-sync) | `--checksum` を付けたときだけ |
-| エクスプローラーでのコピー | いいえ |
+| [adb-sync](https://github.com/arzkar/adb-sync) | いいえ。`--checksum` はコピー前にファイルを比較する |
+| エクスプローラーでのコピー | その機能はない |
 
 2026 年 12 月 30 日に確認。私のテストでは 592 ファイル（4.75 GB）を 31 MB/s でコピーし、すべて一致しました。adb-sync は PC からスマートフォンへのコピーもできます。
 

@@ -94,8 +94,8 @@ py phone_backup.py verify --to "E:\Phone"
 | الأداة | هل تتحقق من كل نسخة عبر MD5؟ |
 |---|---|
 | **Android Photo Backup** | **دائمًا** |
-| [adb-sync](https://github.com/arzkar/adb-sync) | فقط مع `--checksum` |
-| النسخ في مستكشف Windows | لا |
+| [adb-sync](https://github.com/arzkar/adb-sync) | لا. يقارن `--checksum` الملفات قبل النسخ |
+| النسخ في مستكشف Windows | لا يوجد خيار كهذا |
 
 جرى التحقق في 30 ديسمبر 2026. في اختباري نُسخ 592 ملفًا (4.75 GB) بسرعة 31 MB/s وكانت كلها مطابقة. يمكن لأداة adb-sync أيضًا النسخ من الحاسوب إلى الهاتف.
 
